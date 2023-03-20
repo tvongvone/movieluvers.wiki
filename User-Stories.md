@@ -29,6 +29,6 @@ As a logged-in user, I want to log out via an easy to find log out button on the
 
 
 ## Watch List
-* As a logged in User, I would like the ability the create my own Watch List
+As a logged in User, I would like the ability the create my own Watch List
  * While I'm on the `/mywatchlist/new` page
-  * 
+   * I would like the ability to create and name a watchlist
