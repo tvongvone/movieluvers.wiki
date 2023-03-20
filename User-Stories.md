@@ -27,7 +27,17 @@ As a logged-in user, I want to log out via an easy to find log out button on the
    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
    * So that I can easily log out to keep my information secure.
 
-
 ## Watch List
-As a logged in User, I would like the ability the create my own Watch List
- * While I'm on the `/mywatchlist/new` 
+
+## Create Watch List
+As a logged-in user, I would like the ability to create a watchlist
+ * While on the page `/mywatchlists/new`:
+   * I would like to create multiple watchlists
+   * So that I can categorize which type of movie I feel like watching.
+
+## Create Watch List
+As a logged-in user, I would like the ability to create a watchlist
+ * While on the page `/mywatchlists/new`:
+   * I would like to create multiple watchlists
+   * So that I can categorize which type of movie I feel like watching.
+
