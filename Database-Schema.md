@@ -23,7 +23,7 @@
 * Retrieve all of the reviews for a movie
 
 `POST /api/movies/:id/new`
-# Create a review for a movie
+* Create a review for a movie
 
 `UPDATE /api/reviews/:id`
 * Edit a review
